@@ -1,0 +1,5 @@
+Platform,MaxLoanAmount,MinCreditScore,IsEnabled
+App,300000,600,Yes
+USSD,150000,650,Yes
+Agent,200000,620,No
+Partner,100000,700,Yes
